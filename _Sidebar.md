@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/CypherDoesStuff/QuatroDocs/wiki)
