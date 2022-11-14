@@ -2,5 +2,5 @@
 
 ### Guides
 * [Creating a deck](https://github.com/CypherDoesStuff/QuatroDocs/wiki/Creating-a-deck)
-* Visual scripting card logic
+* [Visual scripting and card logic](https://github.com/CypherDoesStuff/QuatroDocs/wiki/Visual-scripting)
 * Using the custom node
