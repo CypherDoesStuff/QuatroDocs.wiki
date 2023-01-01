@@ -35,7 +35,7 @@ The match class also has some convenience methods to simplify basic tasks
 | Syntax      | Description |
 | ----------- | ----------- |
 |match.Draw(int)|Add cards to draw|
-|match.Skip()|Skip the next players turn|
+|match.SkipPlayer()|Skip the next players turn|
 
 ***
 
