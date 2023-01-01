@@ -2,6 +2,7 @@ Here are some examples of various cards
 
 ***
 # Random Card
+This is the code for the random card from the mystery deck, It randomly switches between the main deck cards, or a normal card on play.
 ```lua
 x = random(0, 10)
 
@@ -37,3 +38,5 @@ else
 	card.color = random(0, 4)
 end
 ```
+
+_Note: setting the card number negative allows the cards to stack properly in-game, this isn't needed for normal cards as its handled by the card editor_
