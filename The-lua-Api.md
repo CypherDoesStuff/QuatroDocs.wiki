@@ -30,6 +30,13 @@ Access or modify the current match variables.
 |match.playForwards| The direction of gameplay | bool |
 |match.turn()| Gets the current turn| int |
 
+The match class also has some convenience methods to simplify basic tasks
+
+| Syntax      | Description |
+| ----------- | ----------- |
+|match.Draw(int)|Add cards to draw|
+|match.Skip()|Skip the next players turn|
+
 ***
 
 ### card
