@@ -50,3 +50,5 @@ Access or modify the cards variables.
 |card.title|The card title| string|
 |card.sprite|The index of the cards icon|int|
 |card.drawProtection|Can the card be played to prevent drawing|bool|
+
+You can find the values for each sprite and color [here](https://github.com/CypherDoesStuff/QuatroDocs/wiki/Colors-and-Sprites)
