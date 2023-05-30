@@ -29,13 +29,17 @@ Access or modify the current match variables.
 |match.skip|Will the next player be skipped| bool |
 |match.playForwards| The direction of gameplay | bool |
 |match.turn()| Gets the current turn| int |
+|match.askColors()|Asks the current player for a color|int|
+|match.askPlayers(bool "include current")|Asks the current player for a player|int|
+
+_Note: `askColors()` and `askPlayers()` will pause execution until they return a value_
 
 The match class also has some convenience methods to simplify basic tasks
 
 | Syntax      | Description |
 | ----------- | ----------- |
-|match.Draw(int)|Add cards to draw|
-|match.SkipPlayer()|Skip the next players turn|
+|match.draw(int "amount")|Add cards to draw|
+|match.skipPlayer()|Skip the next players turn|
 
 ***
 
@@ -50,5 +54,39 @@ Access or modify the cards variables.
 |card.title|The card title| string|
 |card.sprite|The index of the cards icon|int|
 |card.drawProtection|Can the card be played to prevent drawing|bool|
+
+### players
+
+A container with all match players
+
+| Syntax      | Description | Value |
+| ----------- | ----------- |------ |
+| players.count | The amount of players | int |
+| players[int] | Gets player by index | player |
+
+### player
+
+Access player variables or methods.
+
+| Syntax      | Description | Value |
+| ----------- | ----------- |------ |
+| .hasTurn | If player has current turn | bool |
+| .cardCount | Get count of players hand | int |
+| .canPlayCard(int "index") | Check if card can be played by index | bool |
+| .isDefenseCard(int "index") | Check if card is defensive by index | bool |
+| .hasDefenseCard(int "index") | Check if player has defense card in hand | bool |
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| .draw(int "amount") | Draw directly to player |
+| .clearHand() | Clear players hand |
+| .discard(int "index") | Discard card from hand by index |
+
+A small example for usage is
+
+`x = player[0].cardCount` 
+Which will return the amount of cards the first player in the match has.
+
+***
 
 You can find the values for each sprite and color [here](https://github.com/CypherDoesStuff/QuatroDocs/wiki/Colors-and-Sprites)
