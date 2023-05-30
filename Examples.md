@@ -2,7 +2,7 @@ Here are some examples of various cards
 
 ***
 # Random Card
-This is the code for the random card from the mystery deck, It randomly switches between the main deck cards, or a normal card on play.
+This is the code for the random card from the unused mystery deck, It randomly switches between the main deck cards, or a normal card on play.
 ```lua
 x = random(0, 10)
 
@@ -40,3 +40,18 @@ end
 ```
 
 _Note: setting the card number negative allows the cards to stack properly in-game, this isn't needed for normal cards as its handled by the card editor_
+
+***
+# Discard all but two
+This is code for the "Last Stand" card in the Quatro! Advanced deck, Which will remove all but two cards from each player.
+```lua
+p = players.count - 1
+for i=0, p do
+  c = players[i].cardCount
+  c = c - 3
+    for o=0, c do
+      players[i].discard(0)
+    end
+end
+```
+_Note: this card only discards the first card in the players hand "0", as discarding the other way would cause an "index error" which would be consumed during playtime._
