@@ -84,7 +84,7 @@ Access player variables or methods.
 
 A small example for usage is
 
-`x = player[0].cardCount` 
+`x = players[0].cardCount` 
 Which will return the amount of cards the first player in the match has.
 
 ***
