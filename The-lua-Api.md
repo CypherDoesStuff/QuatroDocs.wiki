@@ -87,6 +87,11 @@ A small example for usage is
 `x = players[0].cardCount` 
 Which will return the amount of cards the first player in the match has.
 
+### global variables
+
+The Api gives you access to a table for global variables, a quick example:
+`globalVars["exampleVarName"] = 0`
+
 ***
 
 You can find the values for each sprite and color [here](https://github.com/CypherDoesStuff/QuatroDocs/wiki/Colors-and-Sprites)
