@@ -39,7 +39,12 @@ The match class also has some convenience methods to simplify basic tasks
 | Syntax      | Description |
 | ----------- | ----------- |
 |match.draw(int "amount")|Add cards to draw|
-|match.skipPlayer()|Skip the next players turn|
+|match.skipPlayer([Optional] int "players")|Skip the next players turn|
+
+match.skipPlayer now allows skipping multiple players.
+
+Skip all other players example:
+`match.skipPlayer(players.count - 1)` 
 
 ***
 
