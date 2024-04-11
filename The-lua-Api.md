@@ -67,7 +67,15 @@ A container with all match players
 | Syntax      | Description | Value |
 | ----------- | ----------- |------ |
 | players.count | The amount of players | int |
+| players.current | The current player index | int |
 | players[int] | Gets player by index | player |
+
+_Note: players is an iterator, so you can loop over all players with:_
+```lua
+for p in players do
+  --do something with player
+end
+```
 
 ### player
 
@@ -80,6 +88,8 @@ Access player variables or methods.
 | .canPlayCard(int "index") | Check if card can be played by index | bool |
 | .isDefenseCard(int "index") | Check if card is defensive by index | bool |
 | .hasDefenseCard(int "index") | Check if player has defense card in hand | bool |
+| .draw(int "amount", bool "notify") | Draw cards do this player, Optionally show draw numbers | void |
+| .swapHands(int "index") | Swap the players hand with another players | void |
 
 | Syntax      | Description |
 | ----------- | ----------- |
