@@ -79,7 +79,7 @@ end
 
 ### player
 
-Access player variables or methods.
+Variables, Read Only:
 
 | Syntax      | Description | Value |
 | ----------- | ----------- |------ |
@@ -88,14 +88,15 @@ Access player variables or methods.
 | .canPlayCard(int "index") | Check if card can be played by index | bool |
 | .isDefenseCard(int "index") | Check if card is defensive by index | bool |
 | .hasDefenseCard(int "index") | Check if player has defense card in hand | bool |
-| .draw(int "amount", bool "notify") | Draw cards do this player, Optionally show draw numbers | void |
-| .swapHands(int "index") | Swap the players hand with another players | void |
+
+Actions:
 
 | Syntax      | Description |
 | ----------- | ----------- |
-| .draw(int "amount") | Draw directly to player |
+| .draw(int "amount", (Optional) bool "notify") |  Draw cards do this player, Optionally show draw numbers |
 | .clearHand() | Clear players hand |
 | .discard(int "index") | Discard card from hand by index |
+| .swapHands(int "index") | Swap the players hand with another players |
 
 A small example for usage is
 
